@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Lamp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene" id="scene">
+    <div class="ambient-glow"></div>
+    <section class="lamp-area" aria-label="Настільна лампа">
+      <div class="lamp">
+        <div class="shade"><div class="bulb"></div></div>
+        <div class="arm"></div>
+        <div class="joint"></div>
+        <div class="stem"></div>
+        <div class="base"></div>
+      </div>
+      <p class="lamp-caption">YOUR LITTLE LIGHT</p>
+    </section>
+
+    <section class="login-card">
+      <div class="eyebrow">WELCOME BACK</div>
+      <h1>Увійти</h1>
+      <p class="subtitle">Раді знову тебе бачити.</p>
+      <form id="loginForm">
+        <label for="email">Електронна пошта</label>
+        <input id="email" type="email" placeholder="name@example.com" autocomplete="username" required>
+        <label for="password">Пароль</label>
+        <div class="password-wrap">
+          <input id="password" type="password" placeholder="Введи пароль" autocomplete="current-password" required>
+          <button class="show-password" type="button" id="showPassword" aria-label="Показати пароль">◉</button>
+        </div>
+        <div class="form-row">
+          <label class="remember"><input type="checkbox"> Запам'ятати мене</label>
+          <a href="#" id="forgot">Забули пароль?</a>
+        </div>
+        <button class="submit" type="submit">Увійти <span>→</span></button>
+        <p class="message" id="message" role="status"></p>
+      </form>
+      <p class="signup">Немає акаунта? <a href="#" id="signup">Створити</a></p>
+    </section>
+
+    <button class="lamp-switch" id="lampSwitch" type="button" aria-pressed="false">
+      <span class="switch-icon">☼</span>
+      <span><strong>Увімкнути лампу</strong><small>Натисни, щоб змінити освітлення</small></span>
+      <span class="switch-track"><i></i></span>
+    </button>
+    <footer>LOGIN LAMP <span>•</span> A LITTLE LIGHT GOES A LONG WAY</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
